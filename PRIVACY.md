@@ -29,4 +29,4 @@ The extension has no analytics, no tracking and no ads. No data is sold or share
 
 ## Contact
 
-Questions, concerns or bug reports: open an issue at https://github.com/PassengerPrincess2048/flick-ratings-issues/issues
+Questions, concerns or bug reports: open an issue at https://github.com/PassengerPrincess2048/flick-ratings/issues

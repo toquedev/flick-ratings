@@ -1,0 +1,30 @@
+name: Bug report
+description: Ratings missing, wrong title matched, badge in the wrong place, or anything else broken
+labels: [bug]
+body:
+  - type: dropdown
+    id: site
+    attributes:
+      label: Site
+      options: [Netflix, Prime Video, Disney+, Apple TV, YouTube, Settings page, Other]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page address
+      description: The URL of the page where it went wrong.
+      placeholder: https://www.netflix.com/title/...
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what you saw instead. Screenshots help; please crop out personal details.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      description: Shown on chrome://extensions
+      placeholder: "0.4.1"

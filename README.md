@@ -11,7 +11,7 @@ A Chrome extension that shows **IMDb**, **Rotten Tomatoes** and **Metacritic** r
 | Netflix | A title's detail view, above the year / maturity line, and the preview card that pops up when you rest on a tile |
 | Prime Video | A title's page, above Prime's IMDb / year line (also `amazon.com`, `.ca`, `.co.uk` `/gp/video`) |
 | Apple TV | A movie or show page (tv.apple.com), at the start of the year / runtime line |
-| Disney+ | A movie or series page *(first pass)* |
+| Disney+ | A movie or series page *(first pass, see [CONTRIBUTING.md](CONTRIBUTING.md))* |
 | YouTube | Under the video title, for trailers, teasers and movie clips |
 
 On YouTube, a video counts when its title says "trailer" or "teaser", or says "clip" / "scene" along with a bracketed year (`… - Spider-Man: Homecoming (2017) Movie CLIP HD`) or "Official Clip". The badge also shows which title it matched, since that's guessed from the video name.
@@ -37,12 +37,16 @@ Ratings come from the [OMDb API](https://www.omdbapi.com), through a small Cloud
 ## Install
 
 - **From the Chrome Web Store**: link coming soon.
-- **Development build**: see [DEVELOPMENT.md](DEVELOPMENT.md#setup).
+- **From source**: see [CONTRIBUTING.md](CONTRIBUTING.md#setup).
 
 ## Privacy
 
 Only the title, year and type of what you're viewing are sent, to the Flick Ratings API and OMDb. No accounts, analytics or tracking. See [PRIVACY.md](PRIVACY.md).
 
+## Contributing
+
+Streaming sites change often, so bug reports, fixes and new sites are very welcome. [Open an issue](https://github.com/PassengerPrincess2048/flick-ratings/issues/new/choose) or see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
-Proprietary, all rights reserved. See [LICENSE](LICENSE).
+[MIT](LICENSE)

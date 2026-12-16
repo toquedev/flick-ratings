@@ -1,10 +1,10 @@
-# Developing Flick Ratings
+# Contributing to Flick Ratings
 
-Notes for working on the extension and worker. Users report bugs at https://github.com/PassengerPrincess2048/flick-ratings-issues (public, issues only; the code repo is private).
+Thanks for helping! Bug reports with the page URL and what you expected are just as welcome as code: open an issue at https://github.com/PassengerPrincess2048/flick-ratings/issues.
 
 ## Setup
 
-1. Clone the repo (private: needs access).
+1. Clone the repo.
 2. Get a free OMDb key at https://www.omdbapi.com/apikey.aspx. Either paste it into the extension's settings after loading it, or deploy your own worker (see [worker/README.md](worker/README.md)) and set `API_URL` in `background.js`. Never commit a key.
 3. In Chrome, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and pick the repo folder.
 4. After editing, click the extension's reload icon and refresh the site.

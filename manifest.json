@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Flick Ratings: Movie & TV Ratings While You Browse",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "See IMDb, Rotten Tomatoes and Metacritic ratings on Netflix, Prime Video, Disney+, Apple TV and YouTube trailers.",
   "permissions": [
     "storage"

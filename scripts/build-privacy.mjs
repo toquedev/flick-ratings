@@ -1,5 +1,5 @@
 // Turns PRIVACY.md into worker/src/privacy.js, so the worker can serve the
-// privacy policy at /privacy (the GitHub repo is private).
+// privacy policy at /privacy, a short stable URL for the store listing.
 // Run: node scripts/build-privacy.mjs   (then redeploy the worker)
 // Handles the small Markdown subset PRIVACY.md uses: # headings,
 // paragraphs, "- " lists, `code` and bare https:// links.
