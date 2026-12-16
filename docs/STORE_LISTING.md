@@ -64,9 +64,7 @@ Copy-paste text for the Chrome Web Store developer dashboard.
 - I do not use or transfer user data for purposes unrelated to my item's single purpose
 - I do not use or transfer user data to determine creditworthiness or for lending purposes
 
-**Privacy policy URL:** https://flick-ratings.flick-ratings.workers.dev/privacy
-
-(Served by the worker from `PRIVACY.md`. After editing `PRIVACY.md`, run `node scripts/build-privacy.mjs` and redeploy the worker.)
+**Privacy policy URL:** https://github.com/PassengerPrincess2048/flick-ratings/blob/main/PRIVACY.md
 
 ## Distribution tab
 
