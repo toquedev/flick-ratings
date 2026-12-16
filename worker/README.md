@@ -30,7 +30,7 @@ Check it: open `<URL>/ratings?title=Dune&year=2021` in a browser.
 
 ## Optional: lock it to the extension
 
-`ALLOWED_ORIGINS` in `wrangler.toml` lists the extension IDs allowed to call the API from a browser: the Chrome Web Store build and the maintainer's unpacked copy. If you fork this, replace them with your own IDs (an unpacked extension's ID is shown on `chrome://extensions`) and deploy again. Browsers on other websites then can't use the API. (Scripts outside a browser can still call it, which is what the rate limit and cache are for.)
+`ALLOWED_ORIGINS` in `wrangler.toml` lists the extension IDs allowed to call the API from a browser: the Chrome Web Store build and the maintainer's unpacked copy. If the extension's folder moves, its unpacked ID changes: update it here (an unpacked extension's ID is shown on `chrome://extensions`) and deploy again. Browsers on other websites then can't use the API. (Scripts outside a browser can still call it, which is what the rate limit and cache are for.)
 
 ## Test locally
 

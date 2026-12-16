@@ -207,5 +207,16 @@ await check("origin lock rejects other origins when configured", async () => {
   assert.strictEqual((await call(env, "title=Dune", { Origin: "chrome-extension://abc" })).status, 200);
 });
 
+await check("serves the privacy policy, matching PRIVACY.md", async () => {
+  const { readFileSync } = await import("node:fs");
+  const md = readFileSync(new URL("../PRIVACY.md", import.meta.url), "utf8");
+  const updated = md.match(/Last updated: (.*)/)[1];
+  const res = await worker.fetch(new Request("https://api.test/privacy", { headers: { Origin: "https://chromewebstore.google.com" } }), { ALLOWED_ORIGINS: "chrome-extension://abc" }, { waitUntil() {} });
+  assert.strictEqual(res.status, 200);
+  assert.match(res.headers.get("content-type"), /text\/html/);
+  const html = await res.text();
+  assert.ok(html.includes(updated), "privacy.js is out of date: run node scripts/build-privacy.mjs");
+});
+
 console.log(failed ? `${failed} failed` : "all passed");
 process.exit(failed ? 1 : 0);

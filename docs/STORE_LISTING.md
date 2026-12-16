@@ -34,11 +34,13 @@ Copy-paste text for the Chrome Web Store developer dashboard.
 >
 > Smart matching reads the title and year from the page and picks the closest match, so remakes and sequels don't get mixed up. New releases that don't have scores yet show a dash and are re-checked daily.
 >
-> Works out of the box. No account, no tracking, no ads. Open source: https://github.com/PassengerPrincess2048/flick-ratings
+> Works out of the box. No account, no tracking, no ads.
 >
 > Ratings data from the OMDb API. Flick Ratings is an independent project and isn't affiliated with the sites above.
 
 (Don't list brand names in a disclaimer: the first submission was rejected for "keyword spam" over a line naming eight companies.)
+
+**Support URL** (bug reports): https://github.com/PassengerPrincess2048/flick-ratings-issues/issues
 
 **Icon:** `icons/icon128.png`
 
@@ -62,7 +64,9 @@ Copy-paste text for the Chrome Web Store developer dashboard.
 - I do not use or transfer user data for purposes unrelated to my item's single purpose
 - I do not use or transfer user data to determine creditworthiness or for lending purposes
 
-**Privacy policy URL:** https://github.com/PassengerPrincess2048/flick-ratings/blob/main/PRIVACY.md
+**Privacy policy URL:** https://flick-ratings.flick-ratings.workers.dev/privacy
+
+(Served by the worker from `PRIVACY.md`, since the GitHub repo is private. After editing `PRIVACY.md`, run `node scripts/build-privacy.mjs` and redeploy the worker.)
 
 ## Distribution tab
 

@@ -1,6 +1,6 @@
 # Flick Ratings privacy policy
 
-Last updated: December 9, 2026
+Last updated: December 15, 2026
 
 Flick Ratings shows movie and TV ratings on streaming sites. It is built to collect as little as possible.
 
@@ -29,4 +29,4 @@ The extension has no analytics, no tracking and no ads. No data is sold or share
 
 ## Contact
 
-Questions or concerns: open an issue at https://github.com/PassengerPrincess2048/flick-ratings/issues
+Questions, concerns or bug reports: open an issue at https://github.com/PassengerPrincess2048/flick-ratings-issues/issues

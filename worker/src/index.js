@@ -3,6 +3,7 @@
 //
 //   GET /ratings?title=Dune%3A%20Part%20Two&year=2024&kind=   → rating JSON
 //   GET /health                                               → { ok: true }
+//   GET /privacy                                              → privacy policy page
 //
 // Protections:
 //   - The OMDb key is a Worker secret (OMDB_KEY), never sent to clients.
@@ -14,6 +15,7 @@
 //     calling it for an hour and answers RATE_LIMITED.
 
 import Lookup from "../../lookup.js";
+import { PRIVACY_HTML } from "./privacy.js";
 
 const { lookupRatings, omdbFetcher, ttlSeconds } = Lookup;
 
@@ -66,6 +68,11 @@ export default {
     const url = new URL(request.url);
 
     if (url.pathname === "/health") return json({ ok: true });
+    if (url.pathname === "/privacy") {
+      return new Response(PRIVACY_HTML, {
+        headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=3600" },
+      });
+    }
     if (url.pathname !== "/ratings") return json({ error: "NOT_FOUND" }, 404);
     if (request.method !== "GET") return json({ error: "METHOD_NOT_ALLOWED" }, 405);
     if (!originAllowed(request, env)) return json({ error: "FORBIDDEN" }, 403);
